@@ -1,0 +1,44 @@
+# Binaries compiled by Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output directories
+bin/
+build/
+dist/
+
+# Go module & sum files (only ignore if auto-generated — generally keep go.sum)
+# go.sum
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Vendor directory (if you don't commit dependencies)
+vendor/
+
+# IDE files (VS Code, GoLand)
+.vscode/
+.idea/
+
+# Temporary / cache
+*.tmp
+*.temp
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
+
+
+storage
+/config
